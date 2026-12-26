@@ -1,0 +1,6 @@
+.DS_Store
+.local/
+standards/source-documents/
+__pycache__/
+*.py[cod]
+.env

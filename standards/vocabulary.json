@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "entries": [
+    {
+      "key": "assembly.component-definition",
+      "domain": "assembly",
+      "term": "component definition",
+      "definition": "A reusable design that supplies geometry and properties to one or more placements.",
+      "usage": "Use when a change concerns the shared design."
+    },
+    {
+      "key": "assembly.component-occurrence",
+      "domain": "assembly",
+      "term": "component occurrence",
+      "definition": "One placement of a component definition in an assembly, identified by its path from the assembly root.",
+      "usage": "Name the occurrence when hiding one of several copies."
+    },
+    {
+      "key": "geometry.display-mesh",
+      "domain": "geometry",
+      "term": "display mesh",
+      "definition": "A tessellated representation of a shape for display and picking.",
+      "usage": "Identify a result derived from this representation as an estimate when estimation is allowed."
+    },
+    {
+      "key": "geometry.exact-geometry",
+      "domain": "geometry",
+      "term": "exact geometry",
+      "definition": "The model's curves, surfaces and topology for a specific revision, evaluated with the applicable modeling tolerances.",
+      "usage": "Identify the revision when a result depends on this representation."
+    },
+    {
+      "key": "document.revision",
+      "domain": "document",
+      "term": "revision",
+      "definition": "An identified state in the history of one document.",
+      "usage": "Name the document and revision when comparing states across files."
+    }
+  ],
+  "retiredKeys": []
+}

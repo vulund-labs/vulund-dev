@@ -1,0 +1,7 @@
+# Tested with CPython 3.12. Includes the resolved runtime dependencies.
+ezdxf==1.4.5
+shapely==2.2.0
+fonttools==4.69.1
+numpy==2.5.5
+pyparsing==3.3.3
+typing_extensions==4.16.0

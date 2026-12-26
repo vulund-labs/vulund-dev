@@ -1,0 +1,8 @@
+name: vulund-cad-occt8
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pythonocc-core=8.0.1.2
+  - pytest
